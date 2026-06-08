@@ -739,5 +739,5 @@ While **Principal Component Analysis (PCA)** is an exceptional tool for understa
 
 
 
-**To know more** : 
+**To know more** : https://medium.com/@sachinmawati/understanding-principal-component-analysis-pca-cf9d9b53c18d
 
